@@ -10,7 +10,7 @@ greet()
 
 # Global Variables
 
-Dream = "Wanted to become King of the Pirates"
+Dream = "I'm Gonna be King of the Pirates"
 
 def show():
     print(Dream)
@@ -68,4 +68,17 @@ def outer():
         print(msg)
     inner()
 
-outer()        
+outer()     
+
+
+def outer():
+    count = 0
+    def inner():
+        nonlocal count
+        count +=1
+        print("Inner: ", count)
+    inner()
+    inner()
+    print("Outer: ", count)
+
+outer()

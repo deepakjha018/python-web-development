@@ -8,9 +8,10 @@ s = line.split()
 print(s)
 freq = {}
 for i in s:
-    if i in freq:
-        freq[i]+= 1
-    else :
-       freq[i] =1
+    # if i in freq:
+    #     freq[i]+= 1
+    # else :
+    #    freq[i] =1
+    freq[i]=freq.get(i,0)+1
 
 print(freq)       
