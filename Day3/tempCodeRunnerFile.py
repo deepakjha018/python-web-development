@@ -1,5 +1,4 @@
-with open("Day3/textfile.txt",'r') as file:
-#     line = file.readline()
-#     while line:
-#         print(line.strip())
-#         line = file.readline()
+obj2 = CustomRange(10,0,-2)
+
+# for num in obj2:
+#     print(num)
